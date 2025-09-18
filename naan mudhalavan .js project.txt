@@ -1,0 +1,22 @@
+npm init -y
+npm install express cors
+node server.js
+Backend running on http://localhost:5000
+npx create-react-app frontend
+cd frontend
+# Replace src/App.js with your React code
+npm start
+http://localhost:3000
+Insight Stream - Latest News
+-------------------------------------------------
+AI Breakthrough in 2025
+TechCrunch - 9/18/2025
+New AI model beats human benchmarks...
+Read more
+-------------------------------------------------
+
+Climate Change Updates
+BBC News - 9/17/2025
+New agreements signed at the UN summit...
+Read more
+-------------------------------------------------
